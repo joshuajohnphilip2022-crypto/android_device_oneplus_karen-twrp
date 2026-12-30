@@ -121,7 +121,9 @@ TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
 
 # Recovery
 BOARD_HAS_LARGE_FILESYSTEM := true
-TARGET_RECOVERY_PIXEL_FORMAT := "RGBX_8888"
+TARGET_RECOVERY_PIXEL_FORMAT := "ABGR_8888"
+TW_CUSTOM_DISPLAY_RESOLUTION := 1080x2400
+TW_NEW_ION_HEAP := true
 
 # Copy fstab to ensure the first stage boot mounts everything we need.
 # See https://source.android.com/docs/core/architecture/kernel/mounting-partitions-early#fstab-ramdisk
