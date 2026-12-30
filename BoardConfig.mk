@@ -124,7 +124,7 @@ BOARD_HAS_LARGE_FILESYSTEM := true
 TARGET_RECOVERY_PIXEL_FORMAT := "RGBX_8888"
 TW_CUSTOM_DISPLAY_RESOLUTION := 1080x2400
 RECOVERY_GRAPHICS_USE_LINELENGTH := true
-TW_NO_SCREEN_BLANK := true
+TW_FORCE_USE_FBDEV := true
 
 # Copy fstab to ensure the first stage boot mounts everything we need.
 # See https://source.android.com/docs/core/architecture/kernel/mounting-partitions-early#fstab-ramdisk
@@ -152,7 +152,7 @@ TW_BRIGHTNESS_PATH := "/sys/class/leds/lcd-backlight/brightness"
 TW_CUSTOM_CPU_TEMP_PATH := "/sys/class/thermal/thermal_zone5/temp"
 TW_MAX_BRIGHTNESS := 2047
 TW_DEFAULT_BRIGHTNESS := 1200
-TW_SCREEN_BLANK_ON_BOOT := false
+TW_SCREEN_BLANK_ON_BOOT := true
 TARGET_USES_MKE2FS := true
 # TW_EXCLUDE_ENCRYPTED_BACKUPS := false
 TW_EXCLUDE_APEX := false
